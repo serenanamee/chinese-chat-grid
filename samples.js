@@ -1063,6 +1063,111 @@ const SAMPLES = [
       },
     ],
   },
+  // 「最新時事」：跟上面虛構的「新聞讀報」不同，這一類是真實新聞改寫成的練習短文
+  // （學生住在舊金山，以灣區生活和跟台灣有關的財經新聞為主）。每篇文末都標明資料來源與日期，
+  // 數字與人名都照來源查證過；之後更新時事時，舊的可以直接替換掉。
+  {
+    id: "now-muni-fare",
+    category: "最新時事",
+    label: "舊金山 Muni 一月起漲價",
+    labelEn: "SF Muni Fares Rise in January",
+    text:
+      "舊金山 Muni 明年一月漲價，單程票一律三美元\n\n（2026年12月）舊金山市交通局（SFMTA）宣布，Muni 公車與輕軌的票價將從2027年1月4日起調整。成人單程票不論使用 Clipper 卡或付現金，一律收費3美元，原本刷卡的優惠將取消。成人月票從86美元調漲到90美元；叮噹車（cable car）單程票則從9美元大幅調漲到12美元，另外推出18美元的一日票，可以無限次搭乘 Muni 和叮噹車。18歲以下的青少年仍然可以免費搭乘 Muni，但叮噹車除外。交通局也計畫在2027年夏天推出「每日票價上限」：一天內付滿兩趟車資後，當天其他車程都免費。\n\n資料來源：SFMTA 官方公告",
+    vocab: [
+      {
+        word: "票價",
+        meaning: "搭車、看表演等需要付的票的價格。",
+        meaningEn: "fare; ticket price",
+        examples: ["演唱會的票價比去年貴了不少。", "如果提早一個月訂票，票價會比較便宜。"],
+      },
+      {
+        word: "調漲",
+        meaning: "把價格、費用往上調高。",
+        meaningEn: "to raise (a price or fee)",
+        examples: ["因為成本增加，這家咖啡店決定調漲售價。", "房東通知我們明年房租要調漲百分之五。"],
+      },
+      {
+        word: "單程票",
+        meaning: "只能搭乘一趟、不包含回程的車票。",
+        meaningEn: "single-ride ticket; one-way ticket",
+        examples: ["我只買了單程票，回程還沒決定。", "比起單程票，常搭車的人買月票比較划算。"],
+      },
+      {
+        word: "優惠",
+        meaning: "比平常更便宜或更好的條件。",
+        meaningEn: "discount; special offer; preferential terms",
+        examples: ["學生出示學生證就可以享有優惠。", "這個優惠只到這個週末為止。"],
+      },
+    ],
+  },
+  {
+    id: "now-lets-glow",
+    category: "最新時事",
+    label: "舊金山市中心光雕藝術節",
+    labelEn: "Let's Glow SF Light Festival",
+    text:
+      "舊金山市中心點燈，免費光雕藝術節登場\n\n（2026年12月）號稱全美最大免費節慶光雕藝術節的「Let's Glow SF」，12月4日晚上在渡輪大廈（Ferry Building）前的廣場點燈開幕，活動會持續到12月13日，一共十個晚上。今年是活動第六年舉辦，由市中心商圈組織 Downtown SF Partnership 主辦，光雕作品投影在金融區多棟大樓的外牆上，每天晚上大約從五點半開始循環播放。民眾不需要門票，可以邊散步邊欣賞，很適合下班後和家人朋友一起去看。\n\n資料來源：Downtown SF Partnership 活動資訊",
+    vocab: [
+      {
+        word: "光雕",
+        meaning: "把影像投射在建築物等表面上的藝術表演。",
+        meaningEn: "projection mapping; light projection art on buildings",
+        examples: ["跨年晚會上的光雕秀吸引了很多人拍照。", "這棟老建築晚上會有光雕表演。"],
+      },
+      {
+        word: "開幕",
+        meaning: "活動、展覽或商店正式開始。",
+        meaningEn: "to open; opening (of an event, exhibition or store)",
+        examples: ["新的百貨公司下個月開幕。", "展覽開幕當天來了很多記者。"],
+      },
+      {
+        word: "循環",
+        meaning: "一次又一次重複進行。",
+        meaningEn: "to loop; to cycle; to repeat continuously",
+        examples: ["店裡一直循環播放同一首聖誕歌。", "這段廣告影片在車站的螢幕上循環播放。"],
+      },
+      {
+        word: "主辦",
+        meaning: "負責籌劃並舉辦活動。",
+        meaningEn: "to host; to organize (an event)",
+        examples: ["這場研討會由三家科技公司共同主辦。", "主辦單位提醒大家提早入場。"],
+      },
+    ],
+  },
+  {
+    id: "now-chip-tariff",
+    category: "最新時事",
+    label: "台美晶片關稅與台積電德州新廠",
+    labelEn: "Taiwan–US Chip Tariffs & TSMC Texas",
+    text:
+      "台灣爭取晶片關稅優惠，台積電評估德州新廠\n\n（2026年11月）美國還沒公布依照「232條款」對進口半導體課徵的關稅稅率，台灣行政院副院長鄭麗君26日表示，台灣已經爭取到優惠待遇。根據今年1月台美簽署的投資備忘錄，在美國投資的台灣企業，可以在約定的配額內免繳這項關稅，配額以外的稅率也不超過15%。依照美國商務部的說法，企業在美國建廠期間，可以免稅進口相當於規劃產能2.5倍的晶片，完工後降為1.5倍。台灣也承諾，台灣企業將在美國投資2500億美元。另外，台積電正在評估在德州布拉索斯郡（Brazos County）投資226億美元設廠。對住在灣區、關心科技業的人來說，這也是值得留意的新聞。\n\n資料來源：台北時報（Taipei Times）2026年11月27日報導",
+    vocab: [
+      {
+        word: "配額",
+        meaning: "事先規定好可以分配或使用的數量。",
+        meaningEn: "quota; an allotted amount",
+        examples: ["每個部門的加班配額都不一樣。", "今年的進口配額已經用完了。"],
+      },
+      {
+        word: "優惠待遇",
+        meaning: "比一般情況更有利的條件或對待方式。",
+        meaningEn: "preferential treatment",
+        examples: ["長期合作的客戶可以享有優惠待遇。", "兩國簽約後，彼此的產品都能得到優惠待遇。"],
+      },
+      {
+        word: "產能",
+        meaning: "工廠在一段時間內能生產的數量。",
+        meaningEn: "production capacity",
+        examples: ["新生產線完工後，工廠產能將提高三成。", "訂單太多，現有的產能已經不夠用了。"],
+      },
+      {
+        word: "評估",
+        meaning: "仔細分析後判斷好壞、可行性或價值。",
+        meaningEn: "to evaluate; to assess",
+        examples: ["我們需要先評估這個計畫的成本。", "主管正在評估要不要增加人手。"],
+      },
+    ],
+  },
   // 「台灣職場有趣的習慣」與「年輕人用語對話」是輕鬆調性的補充文章，
   // 讓學生在正式商務中文之外，也能認識台灣職場的實際文化與口語用法。
   // 年輕人用語對話裡的詞（如社畜、機車、雷）屬於非正式口語／網路用語，
