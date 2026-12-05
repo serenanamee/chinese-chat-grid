@@ -1168,6 +1168,213 @@ const SAMPLES = [
       },
     ],
   },
+  // 「美國文化趣談」：學生住在舊金山，用中文介紹美國生活裡有趣的文化習慣，
+  // 常跟台灣的做法對照，讓學生練習用中文描述自己熟悉的生活。內容是一般性的文化介紹，
+  // 不引用特定年份的數字；習慣因地區、家庭而異，文章裡用「很多」「通常」等說法。
+  {
+    id: "us-tipping",
+    category: "美國文化趣談",
+    label: "小費到底要給多少？",
+    labelEn: "How Much Should I Tip?",
+    text:
+      "在美國吃飯，結帳時最讓外國人頭痛的就是小費。一般餐廳通常要另外給帳單金額的百分之十五到二十，服務特別好的話，有人會給更多。原因是很多服務生的底薪不高，小費是收入的重要來源。最近連咖啡店、麵包店結帳時，平板電腦上也會跳出小費選項，讓不少人覺得壓力很大。台灣朋友來美國玩，常常一邊吃飯一邊偷偷用手機算小費，吃完才發現帳單比菜單上的價錢貴了好多！",
+    vocab: [
+      {
+        word: "小費",
+        meaning: "消費後另外給服務人員的錢，表示感謝。",
+        meaningEn: "tip; gratuity",
+        examples: ["這次的服務很周到，我們多給了一點小費。", "有些餐廳會直接把小費加在帳單上。"],
+      },
+      {
+        word: "帳單",
+        meaning: "列出應付金額的單子。",
+        meaningEn: "bill; check",
+        examples: ["吃完飯後，服務生把帳單送到桌上。", "這個月的電話帳單比上個月高。"],
+      },
+      {
+        word: "底薪",
+        meaning: "不包含獎金、加班費等的基本薪水。",
+        meaningEn: "base salary; base pay",
+        examples: ["這份工作底薪不高，但業績獎金很多。", "業務員的收入通常是底薪加上獎金。"],
+      },
+      {
+        word: "頭痛",
+        meaning: "比喻遇到麻煩、不知道怎麼處理的事。",
+        meaningEn: "headache; (figuratively) a troublesome problem",
+        examples: ["每年報稅都讓我很頭痛。", "客戶一直改需求，真讓人頭痛。"],
+      },
+    ],
+  },
+  {
+    id: "us-thanksgiving",
+    category: "美國文化趣談",
+    label: "感恩節：一年一度的火雞大餐",
+    labelEn: "Thanksgiving Turkey Dinner",
+    text:
+      "每年十一月的第四個星期四是美國的感恩節，很多人會從各地回家，跟家人一起吃大餐，有點像台灣的除夕團圓飯。餐桌上的主角是烤火雞，旁邊還有馬鈴薯泥、蔓越莓醬和南瓜派。一隻火雞常常要烤好幾個小時，所以不少家庭一大早就開始準備。吃完飯後，大家喜歡窩在沙發上看美式足球，再吃一塊派當作甜點。隔天就是「黑色星期五」，很多人吃飽睡飽後，又衝去商店搶購打折商品。",
+    vocab: [
+      {
+        word: "團圓",
+        meaning: "家人分開後又聚在一起。",
+        meaningEn: "reunion; family gathering",
+        examples: ["過年是全家團圓的日子。", "他在國外工作，一年只能回家團圓一次。"],
+      },
+      {
+        word: "主角",
+        meaning: "比喻最重要、最受注意的人或東西。",
+        meaningEn: "the star; the main feature (literally: leading role)",
+        examples: ["今天的生日蛋糕是派對的主角。", "這部電影的主角是一隻狗。"],
+      },
+      {
+        word: "窩",
+        meaning: "舒服地待在某個地方不想動。",
+        meaningEn: "to curl up; to hole up somewhere cozy",
+        examples: ["下雨天我只想窩在家裡看電影。", "貓咪最喜歡窩在暖暖的被子裡。"],
+      },
+      {
+        word: "打折",
+        meaning: "用比原價便宜的價格賣東西。",
+        meaningEn: "to discount; on sale",
+        examples: ["這家店的冬衣全部打七折。", "我都等打折的時候才買家電。"],
+      },
+    ],
+  },
+  {
+    id: "us-potluck",
+    category: "美國文化趣談",
+    label: "Potluck：每個人帶一道菜",
+    labelEn: "Potluck Parties",
+    text:
+      "美國人很喜歡辦 potluck，中文常翻成「百樂餐」，意思是每個參加的人都帶一道菜來分享。主人不用一個人準備整桌菜，客人也能品嚐到各種不同的料理。公司、教會、學校和社區都常常舉辦。不過，參加之前最好先在群組裡問一下大家要帶什麼，不然很可能會出現五盤沙拉、三份薯片，卻沒有人帶主菜的情況。如果你不太會做菜，帶飲料或買一盒水果也完全沒問題。很多台灣人會帶炒米粉或滷味，常常一下子就被吃光了！",
+    vocab: [
+      {
+        word: "分享",
+        meaning: "把自己的東西或經驗讓別人一起使用、知道。",
+        meaningEn: "to share",
+        examples: ["她在會議上分享了這次出差的心得。", "我買了一大盒餅乾，帶來跟大家分享。"],
+      },
+      {
+        word: "品嚐",
+        meaning: "仔細地吃，感受食物的味道。",
+        meaningEn: "to taste; to sample (food)",
+        examples: ["這次旅行我們品嚐了很多當地小吃。", "歡迎大家來品嚐我們的新產品。"],
+      },
+      {
+        word: "社區",
+        meaning: "住在同一個區域的人和他們生活的地方。",
+        meaningEn: "community; neighborhood",
+        examples: ["我們社區每個月都會打掃公園。", "這個社區有很多年輕家庭。"],
+      },
+      {
+        word: "一下子",
+        meaning: "很短的時間內。",
+        meaningEn: "in no time; all at once",
+        examples: ["新產品一上架，一下子就賣完了。", "他一下子就找到了問題的原因。"],
+      },
+    ],
+  },
+  {
+    id: "us-ugly-sweater",
+    category: "美國文化趣談",
+    label: "醜毛衣派對",
+    labelEn: "Ugly Christmas Sweater Party",
+    text:
+      "每到十二月，美國很多公司和朋友之間會舉辦「醜毛衣派對」。大家故意穿上最誇張、最俗氣的聖誕毛衣，上面可能有會發光的聖誕樹、立體的麋鹿鼻子，甚至還會唱歌。越醜越好，最後還會投票選出「最醜毛衣獎」。這個活動的重點不是時尚，而是好玩、放鬆，讓同事之間有話題可以聊。很多人平常穿著很正式，派對當天卻穿得像聖誕老人的助手，反差讓人忍不住笑出來。",
+    vocab: [
+      {
+        word: "誇張",
+        meaning: "比實際情況更大、更多、更強烈。",
+        meaningEn: "exaggerated; over-the-top",
+        examples: ["他說自己等了一百年，真的太誇張了。", "這頂帽子的設計有點誇張。"],
+      },
+      {
+        word: "俗氣",
+        meaning: "不高雅、不好看，帶點土氣。",
+        meaningEn: "tacky; cheesy",
+        examples: ["這個顏色搭配有點俗氣。", "有些人覺得金色的裝飾很俗氣。"],
+      },
+      {
+        word: "投票",
+        meaning: "用寫票、舉手等方式表示自己的選擇。",
+        meaningEn: "to vote",
+        examples: ["我們用投票的方式決定尾牙地點。", "每個員工都可以投票選出最佳提案。"],
+      },
+      {
+        word: "反差",
+        meaning: "兩種情況對比很明顯，差別很大。",
+        meaningEn: "contrast; striking difference",
+        examples: ["他上班很嚴肅，下班卻很搞笑，反差很大。", "這部電影前後的氣氛反差很明顯。"],
+      },
+    ],
+  },
+  {
+    id: "us-small-talk",
+    category: "美國文化趣談",
+    label: "美國人超愛的 small talk",
+    labelEn: "American Small Talk",
+    text:
+      "在美國，排隊結帳、搭電梯或等咖啡的時候，常常會有陌生人突然跟你聊天：「我喜歡你的外套！」「今天天氣真好，對吧？」這就是 small talk，也就是簡短、輕鬆的閒聊。在台灣，跟不認識的人聊天可能會覺得有點奇怪，但在美國這是一種友善的表現。店員問你「How are you?」的時候，他其實不是真的想知道你過得怎麼樣，只要回答「很好，謝謝，你呢？」就可以了。千萬不要真的開始講自己最近工作有多累喔！",
+    vocab: [
+      {
+        word: "陌生人",
+        meaning: "不認識的人。",
+        meaningEn: "stranger",
+        examples: ["小孩子不要隨便跟陌生人走。", "在國外旅行時，有位陌生人熱心地幫我們指路。"],
+      },
+      {
+        word: "閒聊",
+        meaning: "沒有特定目的、輕鬆地聊天。",
+        meaningEn: "to chat; small talk",
+        examples: ["開會前大家先閒聊了幾分鐘。", "我們在茶水間閒聊週末的計畫。"],
+      },
+      {
+        word: "友善",
+        meaning: "對人親切、和氣。",
+        meaningEn: "friendly",
+        examples: ["這裡的鄰居都很友善。", "新同事對大家都很友善。"],
+      },
+      {
+        word: "千萬",
+        meaning: "一定、無論如何，常用來提醒別人。",
+        meaningEn: "by all means; be sure to (often with 不要: whatever you do, don't)",
+        examples: ["出門前千萬記得帶護照。", "這件事千萬不要告訴別人。"],
+      },
+    ],
+  },
+  {
+    id: "us-super-bowl",
+    category: "美國文化趣談",
+    label: "超級盃：全美國一起看球賽",
+    labelEn: "Super Bowl Sunday",
+    text:
+      "每年二月初的超級盃是美式足球的冠軍賽，也是美國收視率最高的電視節目之一。就算不看球的人，也常常會參加朋友家的「超級盃派對」，一邊吃雞翅、披薩和洋芋片，一邊看比賽。很多人其實是為了看中場表演和廣告才打開電視的，因為大公司會花大錢在比賽期間播出特別製作的廣告，隔天辦公室裡大家都在討論哪支廣告最好笑。對美國人來說，超級盃星期天幾乎就像一個非正式的節日。",
+    vocab: [
+      {
+        word: "冠軍",
+        meaning: "比賽中得到第一名的人或隊伍。",
+        meaningEn: "champion; first place",
+        examples: ["我們隊在籃球比賽中拿到了冠軍。", "她是這次演講比賽的冠軍。"],
+      },
+      {
+        word: "收視率",
+        meaning: "看某個電視節目的觀眾所占的比例。",
+        meaningEn: "TV ratings; viewership",
+        examples: ["這部連續劇的收視率越來越高。", "電視台很重視節目的收視率。"],
+      },
+      {
+        word: "中場",
+        meaning: "比賽進行到一半時休息的時間。",
+        meaningEn: "halftime",
+        examples: ["球賽中場休息時，大家趕快去買飲料。", "中場表演請到了很有名的歌手。"],
+      },
+      {
+        word: "幾乎",
+        meaning: "差不多、接近。",
+        meaningEn: "almost; nearly",
+        examples: ["他幾乎每天都加班到很晚。", "這家店的麵包幾乎一開門就賣光了。"],
+      },
+    ],
+  },
   // 「台灣職場有趣的習慣」與「年輕人用語對話」是輕鬆調性的補充文章，
   // 讓學生在正式商務中文之外，也能認識台灣職場的實際文化與口語用法。
   // 年輕人用語對話裡的詞（如社畜、機車、雷）屬於非正式口語／網路用語，
