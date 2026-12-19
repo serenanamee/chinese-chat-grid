@@ -1101,6 +1101,74 @@ const SAMPLES = [
     ],
   },
   {
+    id: "now-sf-rent",
+    category: "最新時事",
+    label: "舊金山房租一年漲兩成六",
+    labelEn: "SF Rents Up 26% in a Year",
+    text:
+      "AI 熱潮推升房租，舊金山一房公寓月租破四千四\n\n（2026年11月）根據租屋網站 Zumper 最新公布的報告，舊金山一房公寓的租金中位數來到每月4,410美元，比去年同期上漲26%，漲幅居全美之冠，價格也僅次於紐約的4,610美元，排名全美第二貴。分析指出，AI 公司在舊金山大量租用辦公室，再加上許多企業要求員工回到辦公室上班，吸引大批科技業人才搬回灣區，租屋需求大增。不少年輕上班族表示，看房時常常要跟十幾個人競爭，有人乾脆找室友合租，或搬到奧克蘭等房租比較便宜的城市，每天通勤上班。\n\n資料來源：Zumper 2026年11月全美租金報告",
+    vocab: [
+      {
+        word: "中位數",
+        meaning: "把所有數字從小排到大，排在正中間的那個數字。",
+        meaningEn: "median; the middle value when numbers are sorted",
+        examples: ["這個地區家庭收入的中位數大約是十萬美元。", "看房價的時候，中位數比平均數更有參考價值。"],
+      },
+      {
+        word: "漲幅",
+        meaning: "價格上漲的幅度、比例。",
+        meaningEn: "rate of increase; how much a price has gone up",
+        examples: ["今年雞蛋價格的漲幅超過三成。", "這支股票一天的漲幅高達百分之十。"],
+      },
+      {
+        word: "合租",
+        meaning: "幾個人一起租同一間房子，分攤房租。",
+        meaningEn: "to share a rental; to rent a place together and split the rent",
+        examples: ["我跟兩個朋友合租一間三房的公寓。", "剛出社會的年輕人很多都選擇跟別人合租。"],
+      },
+      {
+        word: "通勤",
+        meaning: "每天在住的地方和上班、上學的地方之間來回。",
+        meaningEn: "to commute",
+        examples: ["他每天搭 BART 通勤，單程要四十分鐘。", "搬到公司附近以後，通勤時間少了一半。"],
+      },
+    ],
+  },
+  {
+    id: "now-genz-gifts",
+    category: "最新時事",
+    label: "Z 世代送禮流行「不插電」",
+    labelEn: "Gen Z Wants Screen-Free Gifts",
+    text:
+      "不想再盯著螢幕，Z 世代聖誕送禮瘋桌遊、拼圖\n\n（2026年12月）每天花好幾個小時滑手機的 Z 世代，今年聖誕節送禮反而想遠離螢幕。根據會計師事務所 PwC 的年底消費調查，15到29歲的 Z 世代中，有78%對帶有懷舊感、「不插電」的禮物特別有興趣，像是編織材料包、桌遊和拼圖都賣得很好。樂高今年上半年的營收也比去年同期成長了21%。不少年輕人表示，下班後跟朋友見面玩桌遊、一起做手工，比一個人滑手機更放鬆。一位活動主辦人說：「現在能夠離線，幾乎已經變成一種奢侈。」不過，調查也發現，有45%的 Z 世代打算用 AI 幫忙挑禮物。\n\n資料來源：CNBC 2026年12月10日報導",
+    vocab: [
+      {
+        word: "懷舊",
+        meaning: "想念、喜歡過去的時代或東西。",
+        meaningEn: "nostalgic; missing or loving things from the past",
+        examples: ["這家咖啡廳是懷舊風格，到處都是老海報。", "聽到小時候的卡通歌，讓人很懷舊。"],
+      },
+      {
+        word: "不插電",
+        meaning: "原本指不用電的音樂表演，現在也用來說不需要電、不用螢幕的活動或東西。",
+        meaningEn: "unplugged; screen-free, not needing electricity or a screen",
+        examples: ["這個週末我想來一場不插電的露營。", "這家餐廳的規定是吃飯時不插電，手機要收起來。"],
+      },
+      {
+        word: "營收",
+        meaning: "公司賣東西或提供服務所收到的錢。",
+        meaningEn: "revenue",
+        examples: ["這家公司今年的營收創下新高。", "受到景氣影響，餐廳上個月的營收少了兩成。"],
+      },
+      {
+        word: "奢侈",
+        meaning: "花很多錢在不是必要的東西上；也可以比喻某件事變得很難得。",
+        meaningEn: "luxury; extravagant (also used for something that has become rare)",
+        examples: ["對忙碌的上班族來說，睡到自然醒是一種奢侈。", "他覺得買這麼貴的包包太奢侈了。"],
+      },
+    ],
+  },
+  {
     id: "now-chip-tariff",
     category: "最新時事",
     label: "台美晶片關稅與台積電德州新廠",
