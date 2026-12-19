@@ -1924,6 +1924,46 @@ const SAMPLES = [
     ],
   },
   {
+    id: "chat-cold-morning",
+    category: "生活閒聊（口語）",
+    label: "天冷好睡，起床先發呆",
+    labelEn: "Cold Weather, Slow Mornings",
+    text:
+      "A：最近天氣好冷喔，晚上蓋著厚棉被，真的很好睡。\nB：對啊，冷冷的天氣最好睡了，早上根本爬不出被窩。\nA：你一起床都先做什麼？\nB：我一起床先發呆，放空一下，再摸一下，然後才去刷牙。\nA：「摸一下」是摸什麼？\nB：就是東摸摸、西摸摸，滑個手機、看看窗外，拖一點時間啦。\nA：哈哈，我也是！常常一摸就摸了半小時，最後只好用衝的出門。\nB：所以我現在都把鬧鐘調早十分鐘，專門留給自己賴床。",
+    vocab: [
+      {
+        word: "被窩",
+        meaning: "睡覺時蓋著被子形成的溫暖空間。",
+        meaningEn: "the warm space under the covers; bed covers",
+        examples: ["冬天早上最難的就是離開被窩。", "他一回家就鑽進被窩裡看手機。"],
+      },
+      {
+        word: "發呆",
+        meaning: "眼睛看著前面，腦袋什麼都沒在想，愣愣的樣子。",
+        meaningEn: "to stare blankly; to be lost in a daze",
+        examples: ["上課的時候，他常常看著窗外發呆。", "她坐在咖啡廳發呆了一整個下午。"],
+      },
+      {
+        word: "放空",
+        meaning: "口語，讓腦袋暫時休息、什麼都不想。",
+        meaningEn: "to zone out; to clear your mind and think about nothing (colloquial)",
+        examples: ["工作太累的時候，我會去海邊放空一下。", "下班後我只想躺在沙發上放空。"],
+      },
+      {
+        word: "摸一下",
+        meaning: "口語，指東摸摸、西摸摸，做些不重要的小事拖時間。",
+        meaningEn: "to dawdle; to putter around doing little things (colloquial)",
+        examples: ["他每天出門前都要摸一下，所以常常遲到。", "我先摸一下，等等再開始寫報告。"],
+      },
+      {
+        word: "賴床",
+        meaning: "醒了以後還躺在床上不想起來。",
+        meaningEn: "to linger in bed; to stay in bed after waking up",
+        examples: ["假日我都會賴床到中午。", "鬧鐘響了三次，他還在賴床。"],
+      },
+    ],
+  },
+  {
     id: "kpop-ticket",
     category: "韓流與 Threads 回文",
     label: "Threads：搶演唱會門票",
