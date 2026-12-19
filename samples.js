@@ -1101,40 +1101,6 @@ const SAMPLES = [
     ],
   },
   {
-    id: "now-lets-glow",
-    category: "最新時事",
-    label: "舊金山市中心光雕藝術節",
-    labelEn: "Let's Glow SF Light Festival",
-    text:
-      "舊金山市中心點燈，免費光雕藝術節登場\n\n（2026年12月）號稱全美最大免費節慶光雕藝術節的「Let's Glow SF」，12月4日晚上在渡輪大廈（Ferry Building）前的廣場點燈開幕，活動會持續到12月13日，一共十個晚上。今年是活動第六年舉辦，由市中心商圈組織 Downtown SF Partnership 主辦，光雕作品投影在金融區多棟大樓的外牆上，每天晚上大約從五點半開始循環播放。民眾不需要門票，可以邊散步邊欣賞，很適合下班後和家人朋友一起去看。\n\n資料來源：Downtown SF Partnership 活動資訊",
-    vocab: [
-      {
-        word: "光雕",
-        meaning: "把影像投射在建築物等表面上的藝術表演。",
-        meaningEn: "projection mapping; light projection art on buildings",
-        examples: ["跨年晚會上的光雕秀吸引了很多人拍照。", "這棟老建築晚上會有光雕表演。"],
-      },
-      {
-        word: "開幕",
-        meaning: "活動、展覽或商店正式開始。",
-        meaningEn: "to open; opening (of an event, exhibition or store)",
-        examples: ["新的百貨公司下個月開幕。", "展覽開幕當天來了很多記者。"],
-      },
-      {
-        word: "循環",
-        meaning: "一次又一次重複進行。",
-        meaningEn: "to loop; to cycle; to repeat continuously",
-        examples: ["店裡一直循環播放同一首聖誕歌。", "這段廣告影片在車站的螢幕上循環播放。"],
-      },
-      {
-        word: "主辦",
-        meaning: "負責籌劃並舉辦活動。",
-        meaningEn: "to host; to organize (an event)",
-        examples: ["這場研討會由三家科技公司共同主辦。", "主辦單位提醒大家提早入場。"],
-      },
-    ],
-  },
-  {
     id: "now-chip-tariff",
     category: "最新時事",
     label: "台美晶片關稅與台積電德州新廠",
